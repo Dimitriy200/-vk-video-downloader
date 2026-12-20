@@ -1,0 +1,119 @@
+242 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+242 INFO: Python: 3.13.9
+272 INFO: Platform: Windows-10-10.0.19045-SP0
+272 INFO: Python environment: D:\projects\vk-video-downloader\.venv
+273 INFO: wrote D:\projects\vk-video-downloader\VKVideoDownloader.spec
+276 INFO: Removing temporary files and cleaning cache in C:\Users\dikor\AppData\Local\pyinstaller
+2444 INFO: Module search paths (PYTHONPATH):
+['D:\\projects\\vk-video-downloader',
+ 'C:\\Users\\dikor\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip',
+ 'C:\\Users\\dikor\\AppData\\Local\\Programs\\Python\\Python313\\DLLs',
+ 'C:\\Users\\dikor\\AppData\\Local\\Programs\\Python\\Python313\\Lib',
+ 'C:\\Users\\dikor\\AppData\\Local\\Programs\\Python\\Python313',
+ 'D:\\projects\\vk-video-downloader\\.venv',
+ 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages',
+ 'D:\\projects\\vk-video-downloader']
+3409 INFO: Appending 'binaries' from .spec
+3409 INFO: Appending 'datas' from .spec
+3476 INFO: checking Analysis
+3476 INFO: Building Analysis because Analysis-00.toc is non existent
+3476 INFO: Looking for Python shared library...
+3476 INFO: Using Python shared library: C:\Users\dikor\AppData\Local\Programs\Python\Python313\python313.dll
+3476 INFO: Running Analysis Analysis-00.toc
+3476 INFO: Target bytecode optimization level: 0
+3476 INFO: Initializing module dependency graph...
+3478 INFO: Initializing module graph hook caches...
+3515 INFO: Analyzing modules for base_library.zip ...
+5288 INFO: Processing standard module hook 'hook-math.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5316 INFO: Processing standard module hook 'hook-heapq.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5532 INFO: Processing standard module hook 'hook-encodings.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9314 INFO: Processing standard module hook 'hook-pickle.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13313 INFO: Caching module dependency graph...
+13360 INFO: Analyzing D:\projects\vk-video-downloader\run.py
+13409 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+13411 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+13949 INFO: Processing standard module hook 'hook-_tkinter.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14199 INFO: Processing standard module hook 'hook-yt_dlp.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\yt_dlp\\__pyinstaller'
+217 WARNING: Failed to collect submodules for 'urllib3.contrib.emscripten' because importing 'urllib3.contrib.emscripten' raised: ModuleNotFoundError: No module named 'js'
+15651 WARNING: collect_data_files - skipping data collection for module 'curl_cffi' as it is not a package.
+16608 INFO: Processing standard module hook 'hook-xml.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16715 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17446 INFO: Processing standard module hook 'hook-platform.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17489 INFO: Processing standard module hook 'hook-_ctypes.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17558 INFO: Processing standard module hook 'hook-certifi.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+18390 INFO: Processing standard module hook 'hook-sqlite3.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+18820 INFO: Processing standard module hook 'hook-websockets.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19610 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21684 INFO: Processing standard module hook 'hook-urllib3.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21880 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21882 INFO: SetuptoolsInfo: initializing cached setuptools info...
+22657 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+22667 INFO: Processing standard module hook 'hook-setuptools.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+22685 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22777 INFO: Processing standard module hook 'hook-sysconfig.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+22795 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22796 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+22812 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22813 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+23030 INFO: Processing standard module hook 'hook-_osx_support.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23036 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+23055 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+23543 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23545 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+24471 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+24472 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+25703 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+25704 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+26355 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+26666 INFO: Processing standard module hook 'hook-Cryptodome.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+38623 INFO: Analyzing hidden import 'yt_dlp.__main__'
+38625 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller'
+38626 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller.hook-yt_dlp'
+39097 INFO: Processing standard module hook 'hook-webbrowser.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39719 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+39720 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+39758 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39789 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+39790 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+39833 INFO: Processing standard module hook 'hook-win32ctypes.core.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+41177 INFO: Analyzing hidden import 'yt_dlp.compat._deprecated'
+41184 INFO: Analyzing hidden import 'yt_dlp.compat._legacy'
+41194 INFO: Analyzing hidden import 'yt_dlp.utils._deprecated'
+41199 INFO: Analyzing hidden import 'yt_dlp.utils._legacy'
+41214 INFO: Processing module hooks (post-graph stage)...
+41819 INFO: Processing standard module hook 'hook-_tkinter.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+41856 INFO: Performing binary vs. data reclassification (2036 entries)
+49641 INFO: Looking for ctypes DLLs
+49877 INFO: Analyzing run-time hooks ...
+49884 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+49888 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+49891 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+49894 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+49896 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'D:\\projects\\vk-video-downloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+49976 INFO: Creating base_library.zip...
+50006 INFO: Looking for dynamic libraries
+51328 INFO: Extra DLL search directories (AddDllDirectory): []
+51329 INFO: Extra DLL search directories (PATH): []
+52658 INFO: Warnings written to D:\projects\vk-video-downloader\build\VKVideoDownloader\warn-VKVideoDownloader.txt
+52821 INFO: Graph cross-reference written to D:\projects\vk-video-downloader\build\VKVideoDownloader\xref-VKVideoDownloader.html
+52963 INFO: checking PYZ
+52964 INFO: Building PYZ because PYZ-00.toc is non existent
+52964 INFO: Building PYZ (ZlibArchive) D:\projects\vk-video-downloader\build\VKVideoDownloader\PYZ-00.pyz
+54439 INFO: Building PYZ (ZlibArchive) D:\projects\vk-video-downloader\build\VKVideoDownloader\PYZ-00.pyz completed successfully.
+54533 INFO: checking PKG
+54534 INFO: Building PKG because PKG-00.toc is non existent
+54534 INFO: Building PKG (CArchive) VKVideoDownloader.pkg
+88211 INFO: Building PKG (CArchive) VKVideoDownloader.pkg completed successfully.
+88267 INFO: Bootloader D:\projects\vk-video-downloader\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+88267 INFO: checking EXE
+88267 INFO: Building EXE because EXE-00.toc is non existent
+88267 INFO: Building EXE from EXE-00.toc
+88267 INFO: Copying bootloader EXE to D:\projects\vk-video-downloader\dist\VKVideoDownloader.exe
+88382 INFO: Copying icon to EXE
+88436 INFO: Copying 0 resources to EXE
+88436 INFO: Embedding manifest in EXE
+88484 INFO: Appending PKG archive to EXE
+88575 INFO: Fixing EXE headers
+89950 INFO: Building EXE from EXE-00.toc completed successfully.
+90001 INFO: Build complete! The results are available in: D:\projects\vk-video-downloader\dist
+Adding imports: ['yt_dlp.compat._legacy', 'yt_dlp.compat._deprecated', 'yt_dlp.utils._legacy', 'yt_dlp.utils._deprecated', 'Cryptodome', 'websockets', 'websockets.__main__', 'websockets.asyncio', 'websockets.asyncio.client', 'websockets.asyncio.connection', 'websockets.asyncio.messages', 'websockets.asyncio.router', 'websockets.asyncio.server', 'websockets.auth', 'websockets.cli', 'websockets.client', 'websockets.connection', 'websockets.datastructures', 'websockets.exceptions', 'websockets.extensions', 'websockets.extensions.base', 'websockets.extensions.permessage_deflate', 'websockets.frames', 'websockets.headers', 'websockets.http11', 'websockets.imports', 'websockets.legacy', 'websockets.legacy.auth', 'websockets.legacy.client', 'websockets.legacy.exceptions', 'websockets.legacy.framing', 'websockets.legacy.handshake', 'websockets.legacy.http', 'websockets.legacy.protocol', 'websockets.legacy.server', 'websockets.protocol', 'websockets.proxy', 'websockets.server', 'websockets.speedups', 'websockets.streams', 'websockets.sync', 'websockets.sync.client', 'websockets.sync.connection', 'websockets.sync.messages', 'websockets.sync.router', 'websockets.sync.server', 'websockets.sync.utils', 'websockets.trio', 'websockets.trio.client', 'websockets.trio.connection', 'websockets.trio.messages', 'websockets.trio.router', 'websockets.trio.server', 'websockets.trio.utils', 'websockets.typing', 'websockets.uri', 'websockets.utils', 'websockets.version', 'requests', 'requests.__version__', 'requests._internal_utils', 'requests._types', 'requests.adapters', 'requests.api', 'requests.auth', 'requests.certs', 'requests.compat', 'requests.cookies', 'requests.exceptions', 'requests.help', 'requests.hooks', 'requests.models', 'requests.packages', 'requests.sessions', 'requests.status_codes', 'requests.structures', 'requests.utils', 'urllib3', 'urllib3._base_connection', 'urllib3._collections', 'urllib3._request_methods', 'urllib3._version', 'urllib3.connection', 'urllib3.connectionpool', 'urllib3.contrib', 'urllib3.contrib.pyopenssl', 'urllib3.contrib.socks', 'urllib3.exceptions', 'urllib3.fields', 'urllib3.filepost', 'urllib3.http2', 'urllib3.http2.connection', 'urllib3.http2.probe', 'urllib3.poolmanager', 'urllib3.response', 'urllib3.util', 'urllib3.util.connection', 'urllib3.util.proxy', 'urllib3.util.request', 'urllib3.util.response', 'urllib3.util.retry', 'urllib3.util.ssl_', 'urllib3.util.ssl_match_hostname', 'urllib3.util.ssltransport', 'urllib3.util.timeout', 'urllib3.util.url', 'urllib3.util.util', 'urllib3.util.wait', 'mutagen', 'brotli', 'certifi', 'secretstorage', 'curl_cffi']
